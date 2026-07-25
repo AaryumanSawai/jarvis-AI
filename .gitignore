@@ -1,0 +1,5 @@
+gemini_api.py
+.venv/
+__pycache__/
+*.pyc
+.idea/
